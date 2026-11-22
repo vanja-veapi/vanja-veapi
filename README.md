@@ -88,9 +88,10 @@
   <a href="https://nextjs-dashboard-phi-ten-xry59tb6da.vercel.app"><img src="assets/cards/nextjs-dashboard.svg" alt="Next.js Dashboard" width="49%" /></a>
   <a href="https://vanja-veapi.github.io/wordle/"><img src="assets/cards/wordle.svg" alt="Wordle in Serbian" width="49%" /></a>
   <a href="https://vanja-veapi.github.io/colt-express-turn-manager/"><img src="assets/cards/colt-express.svg" alt="Colt Express turn manager" width="49%" /></a>
+  <a href="assets/projects/sedam.png"><img src="assets/cards/sedam.svg" alt="Sedam – seating planner for weddings and celebrations (private repo)" width="49%" /></a>
 </p>
 
-<sub>Code: [solidarna-kuhinja](https://github.com/Zavrsni-rad-ict/solidarna-kuhinja) · [cinema-frontend](https://github.com/reddit-programatori/cinema-frontend) / [cinema-backend](https://github.com/reddit-programatori/cinema-backend) · Yugo Travel [client](https://yugo-travel-fe-client.vercel.app) / [admin](https://yugo-travel-fe-admin.vercel.app) (private repo) · [nextjs-dashboard](https://github.com/vanja-veapi/nextjs-dashboard) · [wordle](https://github.com/vanja-veapi/wordle) · [colt-express-turn-manager](https://github.com/vanja-veapi/colt-express-turn-manager)</sub>
+<sub>Code: [solidarna-kuhinja](https://github.com/Zavrsni-rad-ict/solidarna-kuhinja) · [cinema-frontend](https://github.com/reddit-programatori/cinema-frontend) / [cinema-backend](https://github.com/reddit-programatori/cinema-backend) · Yugo Travel [client](https://yugo-travel-fe-client.vercel.app) / [admin](https://yugo-travel-fe-admin.vercel.app) (private repo) · [nextjs-dashboard](https://github.com/vanja-veapi/nextjs-dashboard) · [wordle](https://github.com/vanja-veapi/wordle) · [colt-express-turn-manager](https://github.com/vanja-veapi/colt-express-turn-manager) · Sedam (private repo, [screenshot](assets/projects/sedam.png))</sub>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
